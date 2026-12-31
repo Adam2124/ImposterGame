@@ -1,0 +1,352 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000012C00000100000001 /* ImposterGameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000012C00000100000001 /* ImposterGameApp.swift */; };
+		B10000022C00000100000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000022C00000100000001 /* ContentView.swift */; };
+		B10000032C00000100000001 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000032C00000100000001 /* GameModels.swift */; };
+		B10000042C00000100000001 /* WordLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000042C00000100000001 /* WordLibrary.swift */; };
+		B10000052C00000100000001 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000052C00000100000001 /* HapticManager.swift */; };
+		B10000062C00000100000001 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000062C00000100000001 /* SoundManager.swift */; };
+		B10000072C00000100000001 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000072C00000100000001 /* GameViewModel.swift */; };
+		B10000082C00000100000001 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000082C00000100000001 /* AppTheme.swift */; };
+		B10000092C00000100000001 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000092C00000100000001 /* SetupView.swift */; };
+		B100000A2C00000100000001 /* CategoryPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000A2C00000100000001 /* CategoryPickerView.swift */; };
+		B100000B2C00000100000001 /* RevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000B2C00000100000001 /* RevealView.swift */; };
+		B100000C2C00000100000001 /* DiscussionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000C2C00000100000001 /* DiscussionView.swift */; };
+		B100000D2C00000100000001 /* VotingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000D2C00000100000001 /* VotingView.swift */; };
+		B100000E2C00000100000001 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000E2C00000100000001 /* ResultView.swift */; };
+		B100000F2C00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F100000F2C00000100000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		P10000012C00000100000001 /* ImposterGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImposterGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000012C00000100000001 /* ImposterGameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImposterGameApp.swift; sourceTree = "<group>"; };
+		F10000022C00000100000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F10000032C00000100000001 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		F10000042C00000100000001 /* WordLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordLibrary.swift; sourceTree = "<group>"; };
+		F10000052C00000100000001 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		F10000062C00000100000001 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		F10000072C00000100000001 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		F10000082C00000100000001 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		F10000092C00000100000001 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		F100000A2C00000100000001 /* CategoryPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryPickerView.swift; sourceTree = "<group>"; };
+		F100000B2C00000100000001 /* RevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevealView.swift; sourceTree = "<group>"; };
+		F100000C2C00000100000001 /* DiscussionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscussionView.swift; sourceTree = "<group>"; };
+		F100000D2C00000100000001 /* VotingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VotingView.swift; sourceTree = "<group>"; };
+		F100000E2C00000100000001 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		F100000F2C00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F10000102C00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FR0000012C00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000002C00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000012C00000100000001 /* ImposterGame */,
+				G00000022C00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000012C00000100000001 /* ImposterGame */ = {
+			isa = PBXGroup;
+			children = (
+				F10000012C00000100000001 /* ImposterGameApp.swift */,
+				F10000022C00000100000001 /* ContentView.swift */,
+				G00000032C00000100000001 /* Models */,
+				G00000042C00000100000001 /* Data */,
+				G00000052C00000100000001 /* Services */,
+				G00000062C00000100000001 /* ViewModels */,
+				G00000072C00000100000001 /* Theme */,
+				G00000082C00000100000001 /* Views */,
+				F100000F2C00000100000001 /* Assets.xcassets */,
+				F10000102C00000100000001 /* Info.plist */,
+			);
+			path = ImposterGame;
+			sourceTree = "<group>";
+		};
+		G00000022C00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P10000012C00000100000001 /* ImposterGame.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G00000032C00000100000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F10000032C00000100000001 /* GameModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00000042C00000100000001 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F10000042C00000100000001 /* WordLibrary.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		G00000052C00000100000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F10000052C00000100000001 /* HapticManager.swift */,
+				F10000062C00000100000001 /* SoundManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G00000062C00000100000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F10000072C00000100000001 /* GameViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		G00000072C00000100000001 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				F10000082C00000100000001 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		G00000082C00000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F10000092C00000100000001 /* SetupView.swift */,
+				F100000A2C00000100000001 /* CategoryPickerView.swift */,
+				F100000B2C00000100000001 /* RevealView.swift */,
+				F100000C2C00000100000001 /* DiscussionView.swift */,
+				F100000D2C00000100000001 /* VotingView.swift */,
+				F100000E2C00000100000001 /* ResultView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000012C00000100000001 /* ImposterGame */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000022C00000100000001 /* Build configuration list for PBXNativeTarget "ImposterGame" */;
+			buildPhases = (
+				SR0000012C00000100000001 /* Sources */,
+				FR0000012C00000100000001 /* Frameworks */,
+				RS0000012C00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ImposterGame;
+			productName = ImposterGame;
+			productReference = P10000012C00000100000001 /* ImposterGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PR0000012C00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					T10000012C00000100000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = CL0000012C00000100000001 /* Build configuration list for PBXProject "ImposterGame" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000002C00000100000001;
+			productRefGroup = G00000022C00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000012C00000100000001 /* ImposterGame */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RS0000012C00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100000F2C00000100000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SR0000012C00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000012C00000100000001 /* ImposterGameApp.swift in Sources */,
+				B10000022C00000100000001 /* ContentView.swift in Sources */,
+				B10000032C00000100000001 /* GameModels.swift in Sources */,
+				B10000042C00000100000001 /* WordLibrary.swift in Sources */,
+				B10000052C00000100000001 /* HapticManager.swift in Sources */,
+				B10000062C00000100000001 /* SoundManager.swift in Sources */,
+				B10000072C00000100000001 /* GameViewModel.swift in Sources */,
+				B10000082C00000100000001 /* AppTheme.swift in Sources */,
+				B10000092C00000100000001 /* SetupView.swift in Sources */,
+				B100000A2C00000100000001 /* CategoryPickerView.swift in Sources */,
+				B100000B2C00000100000001 /* RevealView.swift in Sources */,
+				B100000C2C00000100000001 /* DiscussionView.swift in Sources */,
+				B100000D2C00000100000001 /* VotingView.swift in Sources */,
+				B100000E2C00000100000001 /* ResultView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000012C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC0000022C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000032C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = ImposterGame/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.impostergame.party;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC0000042C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = ImposterGame/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.impostergame.party;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL0000012C00000100000001 /* Build configuration list for PBXProject "ImposterGame" */ = {
+			isa = XCBuildConfigurationList;
+			buildConfigurations = (
+				BC0000012C00000100000001 /* Debug */,
+				BC0000022C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000022C00000100000001 /* Build configuration list for PBXNativeTarget "ImposterGame" */ = {
+			isa = XCBuildConfigurationList;
+			buildConfigurations = (
+				BC0000032C00000100000001 /* Debug */,
+				BC0000042C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PR0000012C00000100000001 /* Project object */;
+}
