@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "T10000012C00000100000001"
+               BlueprintIdentifier = "AD0000012C00000100000001"
                BuildableName = "ImposterGame.app"
                BlueprintName = "ImposterGame"
                ReferencedContainer = "container:ImposterGame.xcodeproj">
@@ -36,7 +36,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "T10000012C00000100000001"
+            BlueprintIdentifier = "AD0000012C00000100000001"
             BuildableName = "ImposterGame.app"
             BlueprintName = "ImposterGame"
             ReferencedContainer = "container:ImposterGame.xcodeproj">
